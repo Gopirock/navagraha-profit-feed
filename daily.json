@@ -22,9 +22,9 @@
   "note": "Meta ad spend not yet included -- META_ADS_ACCESS_TOKEN not configured yet. realProfit here is Revenue - Backend API Cost only, NOT the full Real Profit.",
   "booksyard": {
     "date": "2026-12-29",
-    "revenue": 6460,
-    "orders": 27,
+    "revenue": 7505,
+    "orders": 32,
     "backendCostPct": 5,
-    "backendCost": 734
+    "backendCost": 786
   }
 }
