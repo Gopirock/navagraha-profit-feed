@@ -1,30 +1,30 @@
 {
   "date": "2026-12-28",
-  "revenue": 13968,
-  "backendApiCost": 1497,
-  "backendApiCostPct": 10.7,
+  "revenue": 18399,
+  "backendApiCost": 1804,
+  "backendApiCostPct": 9.8,
   "backendCostBreakdown": {
-    "claude": 186,
-    "paymentFee": 251,
-    "pdf": 160,
+    "claude": 268,
+    "paymentFee": 331,
+    "pdf": 230,
     "vedicAstro": 183,
-    "sarvam": 133,
+    "sarvam": 164,
     "astrologyApi": 0,
     "cloudflare": 44,
     "wati": 333,
     "email": 67,
-    "buffer": 140,
+    "buffer": 184,
     "bufferPct": 1
   },
   "metaAvailable": false,
   "metaSpendInclGst": null,
-  "realProfit": 12471,
+  "realProfit": 16595,
   "note": "Meta ad spend not yet included -- META_ADS_ACCESS_TOKEN not configured yet. realProfit here is Revenue - Backend API Cost only, NOT the full Real Profit.",
   "booksyard": {
     "date": "2026-12-28",
-    "revenue": 34252,
-    "orders": 128,
+    "revenue": 47129,
+    "orders": 183,
     "backendCostPct": 5,
-    "backendCost": 1713
+    "backendCost": 2356
   }
 }
